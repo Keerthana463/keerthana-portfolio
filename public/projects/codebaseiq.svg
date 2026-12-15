@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 350" role="img" aria-labelledby="title desc">
+  <title id="title">CodebaseIQ project preview</title>
+  <desc id="desc">Code files connected by dependency nodes and an AI analysis panel.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#10183a"/>
+      <stop offset="1" stop-color="#250e34"/>
+    </linearGradient>
+    <linearGradient id="node" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#a855f7"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="350" fill="url(#bg)"/>
+  <g fill="none" stroke="#6e71b7" stroke-width="3" opacity=".42">
+    <path d="M172 92L342 168 548 82 656 190 472 282 254 245Z"/>
+    <path d="M172 92L254 245M342 168L472 282M548 82L472 282M656 190L342 168"/>
+  </g>
+  <g fill="#0b1020" stroke="url(#node)" stroke-width="5">
+    <circle cx="172" cy="92" r="38"/>
+    <circle cx="342" cy="168" r="46"/>
+    <circle cx="548" cy="82" r="38"/>
+    <circle cx="656" cy="190" r="42"/>
+    <circle cx="472" cy="282" r="38"/>
+    <circle cx="254" cy="245" r="34"/>
+  </g>
+  <g fill="none" stroke="#eaf0ff" stroke-width="8" stroke-linecap="round">
+    <path d="M158 92l14 14 22-28"/>
+    <path d="M324 168l18 18 25-34"/>
+    <path d="M532 82l16 16 22-30"/>
+    <path d="M638 190l18 18 24-32"/>
+  </g>
+  <g transform="translate(65 56)">
+    <rect x="0" y="0" width="112" height="25" rx="12" fill="#17213d"/>
+    <rect x="0" y="34" width="82" height="10" rx="5" fill="#22d3ee" opacity=".65"/>
+    <rect x="0" y="52" width="104" height="10" rx="5" fill="#8b5cf6" opacity=".65"/>
+  </g>
+</svg>
